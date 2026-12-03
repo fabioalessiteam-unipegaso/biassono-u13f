@@ -233,17 +233,6 @@
   },
   {
    "g": 8,
-   "n": 15087,
-   "a": "VARESE BASKET SCHOOL",
-   "b": "PRO PATRIA BUSTO",
-   "d": "2026-12-13",
-   "t": "10:00",
-   "pa": null,
-   "pb": null,
-   "v": "PALESTRA DI VALLE OLONA · P.le Don Gabbani VARESE (VA)"
-  },
-  {
-   "g": 8,
    "n": 15085,
    "a": "SPORTIVA SONDRIO",
    "b": "BASKET FEMM.BIASSONO",
@@ -263,6 +252,17 @@
    "pa": null,
    "pb": null,
    "v": "PALESTRA COMUNALE · Via Tarchini 19 OLGIATE COMASCO (CO)"
+  },
+  {
+   "g": 8,
+   "n": 15087,
+   "a": "VARESE BASKET SCHOOL",
+   "b": "PRO PATRIA BUSTO",
+   "d": "2026-12-13",
+   "t": "12:30",
+   "pa": null,
+   "pb": null,
+   "v": "PALAINSUBRIA · Via Monte Generoso 59 VARESE (VA)"
   },
   {
    "g": 9,
@@ -331,5 +331,5 @@
    "v": "PalaScieghiPini · Via Aldo Moro 27 SONDRIO (SO)"
   }
  ],
- "aggiornato": "27 novembre 2026, 20:47"
+ "aggiornato": "3 dicembre 2026, 14:06"
 }
