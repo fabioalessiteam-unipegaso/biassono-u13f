@@ -342,9 +342,9 @@ html.js .gblock[hidden] { display: none; }
   <section class="view" id="calendario">
     <section class="stats" aria-label="Riepilogo">
       <div class="stat"><b id="sV">0</b><span>Vinte</span></div>
-      <div class="stat"><b id="sP">4</b><span>Perse</span></div>
-      <div class="stat"><b id="sF">126</b><span>Punti fatti</span></div>
-      <div class="stat"><b id="sS">370</b><span>Punti subiti</span></div>
+      <div class="stat"><b id="sP">6</b><span>Perse</span></div>
+      <div class="stat"><b id="sF">175</b><span>Punti fatti</span></div>
+      <div class="stat"><b id="sS">503</b><span>Punti subiti</span></div>
     </section>
     <div class="editbar">
       <button type="button" class="btn alt" id="icsBtn">📅 Aggiungi al calendario (.ics)</button>
@@ -443,48 +443,48 @@ html.js .gblock[hidden] { display: none; }
       </div>
       
       <div class="foot" style="margin-top:2px"><span>Gara 15073</span></div>
-    </div></article><article class="match"><div class="date"><span class="dow">sab</span><span class="day">21</span><span class="mon">nov</span><span class="time">17:00</span></div>
+    </div></article><article class="match"><div class="date"><span class="dow">dom</span><span class="day">22</span><span class="mon">nov</span><span class="time">17:00</span></div>
     <div class="body">
       
     <div class="row">
       <div class="crest ro"><img src="loghi/propatria-busto.png" alt="Stemma PRO PATRIA BUSTO"></div>
       <div class="team">PRO PATRIA BUSTO</div>
-      <div class="score ro" aria-label="Punti PRO PATRIA BUSTO"></div>
+      <div class="score ro win" aria-label="Punti PRO PATRIA BUSTO">42</div>
     </div>
     <div class="row">
       <div class="crest ro"><img src="loghi/biassono.png" alt="Stemma BASKET FEMM.BIASSONO"></div>
       <div class="team us">BASKET FEMM.BIASSONO</div>
-      <div class="score ro" aria-label="Punti BASKET FEMM.BIASSONO"></div>
+      <div class="score ro" aria-label="Punti BASKET FEMM.BIASSONO">22</div>
     </div>
       <div class="foot">
         <span class="tag">Trasferta</span>
         <a class="maploc" href="https://www.google.com/maps/search/?api=1&amp;query=PALARIOSTO%20%C2%B7%20Via%20L.%20Ariosto%203%20BUSTO%20ARSIZIO%20(VA)" target="_blank" rel="noopener">PALARIOSTO · Via L. Ariosto 3 BUSTO ARSIZIO (VA)</a>
         
+        <span class="res l">Persa</span>
         
-        <button type="button" class="icsone" data-gara="15076" title="Aggiungi questa partita al calendario" aria-label="Aggiungi questa partita al calendario">📅</button>
         <button type="button" class="icsone share" data-gara="15076" title="Condividi" aria-label="Condividi">📤</button>
       </div>
       
       <div class="foot" style="margin-top:2px"><span>Gara 15076</span></div>
-    </div></article><article class="match home"><div class="date"><span class="dow">sab</span><span class="day">28</span><span class="mon">nov</span><span class="time">17:30</span></div>
+    </div></article><article class="match home"><div class="date"><span class="dow">dom</span><span class="day">29</span><span class="mon">nov</span><span class="time">17:30</span></div>
     <div class="body">
       
     <div class="row">
       <div class="crest ro"><img src="loghi/biassono.png" alt="Stemma BASKET FEMM.BIASSONO"></div>
       <div class="team us">BASKET FEMM.BIASSONO</div>
-      <div class="score ro" aria-label="Punti BASKET FEMM.BIASSONO"></div>
+      <div class="score ro" aria-label="Punti BASKET FEMM.BIASSONO">27</div>
     </div>
     <div class="row">
       <div class="crest ro"><img src="loghi/foxes-giussano.png" alt="Stemma BASKET FOXES GIUSSANO"></div>
       <div class="team">BASKET FOXES GIUSSANO</div>
-      <div class="score ro" aria-label="Punti BASKET FOXES GIUSSANO"></div>
+      <div class="score ro win" aria-label="Punti BASKET FOXES GIUSSANO">91</div>
     </div>
       <div class="foot">
         <span class="tag">Casa</span>
         <a class="maploc" href="https://www.google.com/maps/search/?api=1&amp;query=Palestra%20Comunale%20Brenno%20%C2%B7%20Via%20Parco%20ang.%20via%20Brenno%2C%20Biassono" target="_blank" rel="noopener">Palestra Comunale Brenno · Via Parco ang. via Brenno, Biassono</a>
         
+        <span class="res l">Persa</span>
         
-        <button type="button" class="icsone" data-gara="15080" title="Aggiungi questa partita al calendario" aria-label="Aggiungi questa partita al calendario">📅</button>
         <button type="button" class="icsone share" data-gara="15080" title="Condividi" aria-label="Condividi">📤</button>
       </div>
       
@@ -739,17 +739,6 @@ const GARE = [
  },
  {
   "g": 5,
-  "n": 15076,
-  "a": "PRO PATRIA BUSTO",
-  "b": "BASKET FEMM.BIASSONO",
-  "d": "2026-11-21",
-  "t": "17:00",
-  "pa": null,
-  "pb": null,
-  "v": "PALARIOSTO · Via L. Ariosto 3 BUSTO ARSIZIO (VA)"
- },
- {
-  "g": 5,
   "n": 15078,
   "a": "BASKET FOXES GIUSSANO",
   "b": "SPORTIVA SONDRIO",
@@ -758,6 +747,17 @@ const GARE = [
   "pa": 90,
   "pb": 54,
   "v": "Palestra · Via Longoni · fraz Robbiano, Giussano"
+ },
+ {
+  "g": 5,
+  "n": 15076,
+  "a": "PRO PATRIA BUSTO",
+  "b": "BASKET FEMM.BIASSONO",
+  "d": "2026-11-22",
+  "t": "17:00",
+  "pa": 42,
+  "pb": 22,
+  "v": "PALARIOSTO · Via L. Ariosto 3 BUSTO ARSIZIO (VA)"
  },
  {
   "g": 5,
@@ -772,28 +772,6 @@ const GARE = [
  },
  {
   "g": 6,
-  "n": 15079,
-  "a": "BASKET OLGIATE COMASCO ASD",
-  "b": "PRO PATRIA BUSTO",
-  "d": "2026-11-27",
-  "t": "19:30",
-  "pa": null,
-  "pb": null,
-  "v": "PALESTRA COMUNALE · Via Tarchini 19 OLGIATE COMASCO (CO)"
- },
- {
-  "g": 6,
-  "n": 15080,
-  "a": "BASKET FEMM.BIASSONO",
-  "b": "BASKET FOXES GIUSSANO",
-  "d": "2026-11-28",
-  "t": "17:30",
-  "pa": null,
-  "pb": null,
-  "v": "CASA"
- },
- {
-  "g": 6,
   "n": 15081,
   "a": "VARESE BASKET SCHOOL",
   "b": "SPORTIVA SONDRIO",
@@ -804,15 +782,26 @@ const GARE = [
   "v": "PALAINSUBRIA · Via Monte Generoso 59 VARESE (VA)"
  },
  {
-  "g": 7,
-  "n": 15084,
-  "a": "PRO PATRIA BUSTO",
+  "g": 6,
+  "n": 15080,
+  "a": "BASKET FEMM.BIASSONO",
   "b": "BASKET FOXES GIUSSANO",
-  "d": "2026-12-02",
-  "t": "19:20",
-  "pa": null,
-  "pb": null,
-  "v": "PALAFERRINI · Via Ferrini BUSTO ARSIZIO (VA)"
+  "d": "2026-11-29",
+  "t": "17:30",
+  "pa": 27,
+  "pb": 91,
+  "v": "CASA"
+ },
+ {
+  "g": 6,
+  "n": 15079,
+  "a": "BASKET OLGIATE COMASCO ASD",
+  "b": "PRO PATRIA BUSTO",
+  "d": "2026-11-29",
+  "t": "19:30",
+  "pa": 53,
+  "pb": 38,
+  "v": "PALESTRA COMUNALE · Via Tarchini 19 OLGIATE COMASCO (CO)"
  },
  {
   "g": 7,
@@ -824,6 +813,17 @@ const GARE = [
   "pa": null,
   "pb": null,
   "v": "PalaScieghiPini · Via Aldo Moro 27 SONDRIO (SO)"
+ },
+ {
+  "g": 7,
+  "n": 15084,
+  "a": "PRO PATRIA BUSTO",
+  "b": "BASKET FOXES GIUSSANO",
+  "d": "2026-12-06",
+  "t": "19:20",
+  "pa": 36,
+  "pb": 49,
+  "v": "PALAFERRINI · Via Ferrini BUSTO ARSIZIO (VA)"
  },
  {
   "g": 7,
@@ -937,7 +937,7 @@ const GARE = [
  }
 ];
 const GIORNATA_DATA = {"1": "2026-10-25", "2": "2026-11-01", "3": "2026-11-08", "4": "2026-11-15", "5": "2026-11-22", "6": "2026-11-29", "7": "2026-12-06", "8": "2026-12-13", "9": "2027-01-10", "10": "2027-01-17"};
-const AGGIORNATO = "3 dicembre 2026, 14:06";
+const AGGIORNATO = "4 dicembre 2026, 11:30";
 /* Loghi (facoltativo): cartella "loghi" accanto a index.html, es. 'BASKET FEMM.BIASSONO': 'loghi/biassono.png' */
 const LOGHI = {
   'BASKET FEMM.BIASSONO': 'loghi/biassono.png',

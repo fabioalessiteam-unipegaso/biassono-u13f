@@ -134,17 +134,6 @@
   },
   {
    "g": 5,
-   "n": 15076,
-   "a": "PRO PATRIA BUSTO",
-   "b": "BASKET FEMM.BIASSONO",
-   "d": "2026-11-21",
-   "t": "17:00",
-   "pa": null,
-   "pb": null,
-   "v": "PALARIOSTO · Via L. Ariosto 3 BUSTO ARSIZIO (VA)"
-  },
-  {
-   "g": 5,
    "n": 15078,
    "a": "BASKET FOXES GIUSSANO",
    "b": "SPORTIVA SONDRIO",
@@ -153,6 +142,17 @@
    "pa": 90,
    "pb": 54,
    "v": "Palestra · Via Longoni · fraz Robbiano, Giussano"
+  },
+  {
+   "g": 5,
+   "n": 15076,
+   "a": "PRO PATRIA BUSTO",
+   "b": "BASKET FEMM.BIASSONO",
+   "d": "2026-11-22",
+   "t": "17:00",
+   "pa": 42,
+   "pb": 22,
+   "v": "PALARIOSTO · Via L. Ariosto 3 BUSTO ARSIZIO (VA)"
   },
   {
    "g": 5,
@@ -167,28 +167,6 @@
   },
   {
    "g": 6,
-   "n": 15079,
-   "a": "BASKET OLGIATE COMASCO ASD",
-   "b": "PRO PATRIA BUSTO",
-   "d": "2026-11-27",
-   "t": "19:30",
-   "pa": null,
-   "pb": null,
-   "v": "PALESTRA COMUNALE · Via Tarchini 19 OLGIATE COMASCO (CO)"
-  },
-  {
-   "g": 6,
-   "n": 15080,
-   "a": "BASKET FEMM.BIASSONO",
-   "b": "BASKET FOXES GIUSSANO",
-   "d": "2026-11-28",
-   "t": "17:30",
-   "pa": null,
-   "pb": null,
-   "v": "CASA"
-  },
-  {
-   "g": 6,
    "n": 15081,
    "a": "VARESE BASKET SCHOOL",
    "b": "SPORTIVA SONDRIO",
@@ -199,15 +177,26 @@
    "v": "PALAINSUBRIA · Via Monte Generoso 59 VARESE (VA)"
   },
   {
-   "g": 7,
-   "n": 15084,
-   "a": "PRO PATRIA BUSTO",
+   "g": 6,
+   "n": 15080,
+   "a": "BASKET FEMM.BIASSONO",
    "b": "BASKET FOXES GIUSSANO",
-   "d": "2026-12-02",
-   "t": "19:20",
-   "pa": null,
-   "pb": null,
-   "v": "PALAFERRINI · Via Ferrini BUSTO ARSIZIO (VA)"
+   "d": "2026-11-29",
+   "t": "17:30",
+   "pa": 27,
+   "pb": 91,
+   "v": "CASA"
+  },
+  {
+   "g": 6,
+   "n": 15079,
+   "a": "BASKET OLGIATE COMASCO ASD",
+   "b": "PRO PATRIA BUSTO",
+   "d": "2026-11-29",
+   "t": "19:30",
+   "pa": 53,
+   "pb": 38,
+   "v": "PALESTRA COMUNALE · Via Tarchini 19 OLGIATE COMASCO (CO)"
   },
   {
    "g": 7,
@@ -219,6 +208,17 @@
    "pa": null,
    "pb": null,
    "v": "PalaScieghiPini · Via Aldo Moro 27 SONDRIO (SO)"
+  },
+  {
+   "g": 7,
+   "n": 15084,
+   "a": "PRO PATRIA BUSTO",
+   "b": "BASKET FOXES GIUSSANO",
+   "d": "2026-12-06",
+   "t": "19:20",
+   "pa": 36,
+   "pb": 49,
+   "v": "PALAFERRINI · Via Ferrini BUSTO ARSIZIO (VA)"
   },
   {
    "g": 7,
@@ -331,5 +331,5 @@
    "v": "PalaScieghiPini · Via Aldo Moro 27 SONDRIO (SO)"
   }
  ],
- "aggiornato": "3 dicembre 2026, 14:06"
+ "aggiornato": "4 dicembre 2026, 11:30"
 }
