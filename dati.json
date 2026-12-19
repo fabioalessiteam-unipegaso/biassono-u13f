@@ -172,8 +172,8 @@
    "b": "SPORTIVA SONDRIO",
    "d": "2026-11-29",
    "t": "12:00",
-   "pa": null,
-   "pb": null,
+   "pa": 70,
+   "pb": 36,
    "v": "PALAINSUBRIA · Via Monte Generoso 59 VARESE (VA)"
   },
   {
@@ -238,8 +238,8 @@
    "b": "BASKET FEMM.BIASSONO",
    "d": "2026-12-13",
    "t": "11:00",
-   "pa": null,
-   "pb": null,
+   "pa": 84,
+   "pb": 32,
    "v": "PalaScieghiPini · Via Aldo Moro 27 SONDRIO (SO)"
   },
   {
@@ -249,8 +249,8 @@
    "b": "BASKET FOXES GIUSSANO",
    "d": "2026-12-13",
    "t": "11:30",
-   "pa": null,
-   "pb": null,
+   "pa": 47,
+   "pb": 36,
    "v": "PALESTRA COMUNALE · Via Tarchini 19 OLGIATE COMASCO (CO)"
   },
   {
@@ -260,8 +260,8 @@
    "b": "PRO PATRIA BUSTO",
    "d": "2026-12-13",
    "t": "12:30",
-   "pa": null,
-   "pb": null,
+   "pa": 58,
+   "pb": 30,
    "v": "PALAINSUBRIA · Via Monte Generoso 59 VARESE (VA)"
   },
   {
@@ -331,5 +331,5 @@
    "v": "PalaScieghiPini · Via Aldo Moro 27 SONDRIO (SO)"
   }
  ],
- "aggiornato": "11 dicembre 2026, 05:08"
+ "aggiornato": "19 dicembre 2026, 16:40"
 }

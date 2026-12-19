@@ -342,9 +342,9 @@ html.js .gblock[hidden] { display: none; }
   <section class="view" id="calendario">
     <section class="stats" aria-label="Riepilogo">
       <div class="stat"><b id="sV">0</b><span>Vinte</span></div>
-      <div class="stat"><b id="sP">6</b><span>Perse</span></div>
-      <div class="stat"><b id="sF">175</b><span>Punti fatti</span></div>
-      <div class="stat"><b id="sS">503</b><span>Punti subiti</span></div>
+      <div class="stat"><b id="sP">7</b><span>Perse</span></div>
+      <div class="stat"><b id="sF">207</b><span>Punti fatti</span></div>
+      <div class="stat"><b id="sS">587</b><span>Punti subiti</span></div>
     </section>
     <div class="editbar">
       <button type="button" class="btn alt" id="icsBtn">📅 Aggiungi al calendario (.ics)</button>
@@ -489,30 +489,30 @@ html.js .gblock[hidden] { display: none; }
       </div>
       
       <div class="foot" style="margin-top:2px"><span>Gara 15080</span></div>
-    </div></article><article class="match next"><div class="date"><span class="dow">dom</span><span class="day">13</span><span class="mon">dic</span><span class="time">11:00</span></div>
+    </div></article><article class="match"><div class="date"><span class="dow">dom</span><span class="day">13</span><span class="mon">dic</span><span class="time">11:00</span></div>
     <div class="body">
       
     <div class="row">
       <div class="crest ro"><img src="loghi/sondrio.png" alt="Stemma SPORTIVA SONDRIO"></div>
       <div class="team">SPORTIVA SONDRIO</div>
-      <div class="score ro" aria-label="Punti SPORTIVA SONDRIO"></div>
+      <div class="score ro win" aria-label="Punti SPORTIVA SONDRIO">84</div>
     </div>
     <div class="row">
       <div class="crest ro"><img src="loghi/biassono.png" alt="Stemma BASKET FEMM.BIASSONO"></div>
       <div class="team us">BASKET FEMM.BIASSONO</div>
-      <div class="score ro" aria-label="Punti BASKET FEMM.BIASSONO"></div>
+      <div class="score ro" aria-label="Punti BASKET FEMM.BIASSONO">32</div>
     </div>
       <div class="foot">
         <span class="tag">Trasferta</span>
         <a class="maploc" href="https://www.google.com/maps/search/?api=1&amp;query=PalaScieghiPini%20%C2%B7%20Via%20Aldo%20Moro%2027%20SONDRIO%20(SO)" target="_blank" rel="noopener">PalaScieghiPini · Via Aldo Moro 27 SONDRIO (SO)</a>
-        <span class="nextflag">Prossima</span>
         
-        <button type="button" class="icsone" data-gara="15085" title="Aggiungi questa partita al calendario" aria-label="Aggiungi questa partita al calendario">📅</button>
+        <span class="res l">Persa</span>
+        
         <button type="button" class="icsone share" data-gara="15085" title="Condividi" aria-label="Condividi">📤</button>
       </div>
-      <div class="foot" style="margin-top:2px"><span class="meteo" id="meteo"></span></div>
+      
       <div class="foot" style="margin-top:2px"><span>Gara 15085</span></div>
-    </div></article><article class="match home"><div class="date"><span class="dow">sab</span><span class="day">19</span><span class="mon">dic</span><span class="time">15:00</span></div>
+    </div></article><article class="match home next"><div class="date"><span class="dow">sab</span><span class="day">19</span><span class="mon">dic</span><span class="time">15:00</span></div>
     <div class="body">
       
     <div class="row">
@@ -528,12 +528,12 @@ html.js .gblock[hidden] { display: none; }
       <div class="foot">
         <span class="tag">Casa</span>
         <a class="maploc" href="https://www.google.com/maps/search/?api=1&amp;query=Palestra%20Comunale%20Brenno%20%C2%B7%20Via%20Parco%20ang.%20via%20Brenno%2C%20Biassono" target="_blank" rel="noopener">Palestra Comunale Brenno · Via Parco ang. via Brenno, Biassono</a>
-        
+        <span class="nextflag">Prossima</span>
         
         <button type="button" class="icsone" data-gara="15082" title="Aggiungi questa partita al calendario" aria-label="Aggiungi questa partita al calendario">📅</button>
         <button type="button" class="icsone share" data-gara="15082" title="Condividi" aria-label="Condividi">📤</button>
       </div>
-      
+      <div class="foot" style="margin-top:2px"><span class="meteo" id="meteo"></span></div>
       <div class="foot" style="margin-top:2px"><span>Gara 15082</span></div>
     </div></article><article class="match"><div class="date"><span class="dow">sab</span><span class="day">9</span><span class="mon">gen</span><span class="time">17:00</span></div>
     <div class="body">
@@ -777,8 +777,8 @@ const GARE = [
   "b": "SPORTIVA SONDRIO",
   "d": "2026-11-29",
   "t": "12:00",
-  "pa": null,
-  "pb": null,
+  "pa": 70,
+  "pb": 36,
   "v": "PALAINSUBRIA · Via Monte Generoso 59 VARESE (VA)"
  },
  {
@@ -843,8 +843,8 @@ const GARE = [
   "b": "BASKET FEMM.BIASSONO",
   "d": "2026-12-13",
   "t": "11:00",
-  "pa": null,
-  "pb": null,
+  "pa": 84,
+  "pb": 32,
   "v": "PalaScieghiPini · Via Aldo Moro 27 SONDRIO (SO)"
  },
  {
@@ -854,8 +854,8 @@ const GARE = [
   "b": "BASKET FOXES GIUSSANO",
   "d": "2026-12-13",
   "t": "11:30",
-  "pa": null,
-  "pb": null,
+  "pa": 47,
+  "pb": 36,
   "v": "PALESTRA COMUNALE · Via Tarchini 19 OLGIATE COMASCO (CO)"
  },
  {
@@ -865,8 +865,8 @@ const GARE = [
   "b": "PRO PATRIA BUSTO",
   "d": "2026-12-13",
   "t": "12:30",
-  "pa": null,
-  "pb": null,
+  "pa": 58,
+  "pb": 30,
   "v": "PALAINSUBRIA · Via Monte Generoso 59 VARESE (VA)"
  },
  {
@@ -937,7 +937,7 @@ const GARE = [
  }
 ];
 const GIORNATA_DATA = {"1": "2026-10-25", "2": "2026-11-01", "3": "2026-11-08", "4": "2026-11-15", "5": "2026-11-22", "6": "2026-11-29", "7": "2026-12-06", "8": "2026-12-13", "9": "2027-01-10", "10": "2027-01-17"};
-const AGGIORNATO = "11 dicembre 2026, 05:08";
+const AGGIORNATO = "19 dicembre 2026, 16:40";
 /* Loghi (facoltativo): cartella "loghi" accanto a index.html, es. 'BASKET FEMM.BIASSONO': 'loghi/biassono.png' */
 const LOGHI = {
   'BASKET FEMM.BIASSONO': 'loghi/biassono.png',
