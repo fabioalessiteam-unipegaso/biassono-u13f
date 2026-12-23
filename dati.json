@@ -211,6 +211,17 @@
   },
   {
    "g": 7,
+   "n": 15082,
+   "a": "BASKET FEMM.BIASSONO",
+   "b": "VARESE BASKET SCHOOL",
+   "d": "2026-12-06",
+   "t": "15:00",
+   "pa": 26,
+   "pb": 105,
+   "v": "CASA"
+  },
+  {
+   "g": 7,
    "n": 15084,
    "a": "PRO PATRIA BUSTO",
    "b": "BASKET FOXES GIUSSANO",
@@ -219,17 +230,6 @@
    "pa": 36,
    "pb": 49,
    "v": "PALAFERRINI · Via Ferrini BUSTO ARSIZIO (VA)"
-  },
-  {
-   "g": 7,
-   "n": 15082,
-   "a": "BASKET FEMM.BIASSONO",
-   "b": "VARESE BASKET SCHOOL",
-   "d": "2026-12-19",
-   "t": "15:00",
-   "pa": null,
-   "pb": null,
-   "v": "CASA"
   },
   {
    "g": 8,
@@ -331,5 +331,5 @@
    "v": "PalaScieghiPini · Via Aldo Moro 27 SONDRIO (SO)"
   }
  ],
- "aggiornato": "19 dicembre 2026, 16:40"
+ "aggiornato": "23 dicembre 2026, 18:43"
 }
